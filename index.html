@@ -1,0 +1,191 @@
+<html>
+
+
+<head>
+<meta charset="UTF-8">
+<title>KEN'S COFFEE HOUSE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<style>
+
+.infinite-banner{
+    display:flex;
+    align-items:center;
+    gap:120px;
+    padding:70px 0;
+
+    /* Dim the logo watermark */
+    background:url("logo.png") center center repeat-x;
+    background-size:120px auto;
+    position:relative;
+}
+
+.infinite-banner::before{
+    content:"";
+    position:absolute;
+    top:0; left:0; right:0; bottom:0;
+    background:rgba(0,0,0,0.25);
+    z-index:0;
+
+}
+
+.banner-text{
+    position:relative;
+    z-index:1;
+    font-size:48px;
+    font-weight:bold;
+    color:white;
+    letter-spacing:2px;
+    white-space:nowrap;
+
+    /* Strong glow for readability */
+    text-shadow:
+      0 0 10px #000,
+      0 0 20px #000,
+      0 0 40px #000;
+}
+
+
+
+body{background:sandybrown;color:black;font-family:Arial}
+.navbar-brand{display:flex;align-items:center}
+.nav-logo{height:36px;margin-right:10px}
+.brand-text{font-weight:bold}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-inverse">
+<div class="container-fluid">
+<div class="navbar-header">
+<a class="navbar-brand" href="index.html">
+<img src="20.png" class="nav-logo">
+<span class="brand-text">KEN'S COFFEE HOUSE</span>
+</a>
+</div>
+<ul class="nav navbar-nav">
+<li class="active"><a href="index.html">HOME</a></li>
+<li><a href="shop.html">SHOP</a></li>
+<li><a href="contact.html">CONTACT</a></li>
+</ul>
+</div>
+</nav>
+
+<marquee behavior="alternate" direction="left" scrollamount="5">
+  <div class="infinite-banner">
+    <span class="banner-text">WELCOME TO KEN'S COFFEE HOUSE</span>
+    <span class="banner-text">WELCOME TO KEN'S COFFEE HOUSE</span>
+  
+  </div>
+</marquee>
+
+
+<div class="container" style="margin-top:60px;">
+<h2 class="text-center">🔥 Best Sellers</h2>
+<div class="row">
+
+<div class="col-sm-4">
+<div class="panel panel-default text-center">
+<img src="1" style="width:100%;max-height:200px;object-fit:contain">
+<h4>Affogato</h4>
+<p>₱290</p>
+<a href="shop.html" class="btn btn-danger btn-block">Shop Now</a>
+</div>
+</div>
+
+<div class="col-sm-4">
+<div class="panel panel-default text-center">
+<img src="2" style="width:100%;max-height:200px;object-fit:contain">
+<h4>Cortado</h4>
+<p>₱175</p>
+<a href="shop.html" class="btn btn-danger btn-block">Shop Now</a>
+</div>
+</div>
+
+<div class="col-sm-4">
+<div class="panel panel-default text-center">
+<img src="3" style="width:100%;max-height:200px;object-fit:contain">
+<h4>Flat White</h4>
+<p>₱200</p>
+<a href="shop.html" class="btn btn-danger btn-block">Shop Now</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="container text-center" style="margin-top:80px;">
+<h2>Why Choose Ken's coffee house?</h2>
+<div class="row">
+
+<div class="col-sm-4">
+<h4>✔Premium Quality Coffee</h4>
+<p>We use carefully selected coffee beans to give you rich flavor and great aroma in every cup..</p>
+</div>
+
+<div class="col-sm-4">
+<h4>✔ Affordable Prices</h4>
+<p>Great-tasting coffee that won’t hurt your budget.</p>
+</div>
+
+<div class="col-sm-4">
+<h4>✔ Friendly & Cozy Atmosphere</h4>
+<p>A relaxing place where you can chill, study, work, or catch up with friends.</p>
+</div>
+
+<div class="col-sm-4">
+<h4>✔ Fresh Ingredients</h4>
+<p>Only fresh and high-quality ingredients go into our drinks.</p>
+</div>
+
+<div class="col-sm-4">
+<h4>✔Made with Passion</h4>
+<p>Every drink is prepared with care, love, and attention to detail.</p>
+</div>
+
+<div class="col-sm-4">
+<h4>✔Fast & Reliable Service</h4>
+<p>We value your time—quality coffee served without long waiting.</p>
+</div>
+
+<div class="col-sm-4">
+<h4>✔Local & Community-Based</h4>
+<p>Proudly serving the community and supporting local coffee lovers.</p>
+</div>
+
+
+</div>
+</div>
+
+<div class="container text-center" style="margin-top:100px;">
+<h2>What Our Customers Say</h2>
+
+<div class="row">
+<div class="col-sm-4">
+<p>⭐⭐⭐⭐⭐</p>
+<p>"Sobra kalami og grabe ang creativity!"</p>
+<strong>-Lemer</strong>
+</div>
+
+<div class="col-sm-4">
+<p>⭐⭐⭐⭐⭐</p>
+<p>"Goods kaau ilang service."</p>
+<strong>-Jay-jay</strong>
+</div>
+
+<div class="col-sm-4">
+<p>⭐⭐⭐⭐⭐</p>
+<p>"Grabe ka friendly ang mga tao didto."</p>
+<strong>-Cababat</strong>
+</div>
+</div>
+</div>
+
+
+
+</body>
+</html>
